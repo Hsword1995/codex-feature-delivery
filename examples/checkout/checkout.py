@@ -13,7 +13,7 @@ def checkout(subtotal_cents, fee_cents):
         ("手续费", yuan(fee_cents)),
         ("总计", yuan(total_cents)),
     ]
-    payment_request = {"currency": "CNY", "amount_cents": total_cents + fee_cents}
+    payment_request = {"currency": "CNY", "amount_cents": total_cents}
     return confirmation, payment_request
 
 
